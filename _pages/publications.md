@@ -32,7 +32,8 @@ Book Chapters
 Working Papers
 ==============
 
-1. [Pollert, I.](https://polisci.la.psu.edu/people/isaac-pollert/), [Desmarais, B.](https://brucedesmarais.com/), [Cifci, M.](https://www.linkedin.com/in/mkaficifci/), **Fong, C. S.**, & Gopal, I. Fraud, Fairness, and Framing: How State Legislators Tweet about Elections. [[pdf](/files/Fraud,%20Fairness,%20and%20Framing.pdf)]  
+1. [Pollert, I.](https://polisci.la.psu.edu/people/isaac-pollert/), [Desmarais, B.](https://brucedesmarais.com/), [Cifci, M.](https://www.linkedin.com/in/mkaficifci/), **Fong, C. S.**, & Gopal, I. Who Talks about Elections and Who
+Challenges Them: State Legislators on Twitter, 2020–2021. [[pdf](/files/Election_integrity_revised_manuscript.pdf)]  
    * Keywords: Elections; State Politics; Social Media; Election Integrity; Elite Rhetoric; Partisan Polarization  
    * **Revise & Resubmit at Journal of Information, Technology & Politics**
    * Presented at APSA 2023 and SPPC 2025
