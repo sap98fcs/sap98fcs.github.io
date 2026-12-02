@@ -1,4 +1,3 @@
-<img width="468" height="428" alt="image" src="https://github.com/user-attachments/assets/a662c5f8-3b44-44d7-8c4f-b46c5ae80bc7" />---
 layout: archive
 title: "Research"
 permalink: /publications/
